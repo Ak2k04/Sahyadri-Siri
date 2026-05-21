@@ -1,0 +1,23 @@
+{
+  "stream_id": "kali_stream_001",
+  "stream_name": "Kali Nadi near Hebri",
+  "previous_score": null,
+  "reports": [
+    {
+      "clarity": 2,
+      "flow": "LOW",
+      "smell": "STRONG",
+      "visiblePollution": true,
+      "pollutionNote": "Foam and dark colour",
+      "ageMinutes": 10
+    },
+    {
+      "clarity": 3,
+      "flow": "LOW",
+      "smell": "MILD",
+      "visiblePollution": false,
+      "pollutionNote": "",
+      "ageMinutes": 45
+    }
+  ]
+}
